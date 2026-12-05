@@ -42,6 +42,6 @@ Every improvement should make tomorrow's work easier than today's.
 
 ## Learn more
 
-⬡ [JenOS Studio](https://jen-os-studio.netlify.app/)
+✦ [JenOS Studio](https://jen-os-studio.netlify.app/)
 
 Creaive · Connected · Innovative
