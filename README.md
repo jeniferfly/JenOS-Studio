@@ -37,3 +37,11 @@ Experiments and prototypes
 Future Jen is the primary user.
 
 Every improvement should make tomorrow's work easier than today's.
+
+---
+
+## Learn more
+
+⬡ [JenOS Studio](https://jen-os-studio.netlify.app/)
+
+Creaive · Connected · Innovative
